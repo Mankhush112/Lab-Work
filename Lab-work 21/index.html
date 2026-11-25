@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        body {
+            background-color: rgb(232, 30, 175);
+        }
+        </style>
+    <input type="number" id="valA">
+    <input type="number" id="valB">
+    <button onclick="sum()">sum</button>
+    <p id="result">
+        <script>
+            function sum(){
+                var a = Number(document.getElementById("valA").value);
+                var b = Number(document.getElementById("valB").value);
+                document.getElementById("result").innerHTML = a + b ;
+            }
+        </script>
+    </p>
+</body>
+</html>
