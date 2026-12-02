@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Feed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">SocialHub</h2>
+
+        <nav>
+            <a href="#" class="active">🏠 Home</a>
+            <a href="#">🔍 Explore</a>
+            <a href="#">🎬 Reels</a>
+            <a href="#">💬 Messages</a>
+            <a href="#">🔔 Notifications</a>
+            <a href="#">👤 Profile</a>
+            <a href="#">⚙ Settings</a>
+        </nav>
+
+        <button class="create-btn">+ Create Post</button>
+    </aside>
+
+
+    <!-- MAIN FEED -->
+    <main class="feed">
+
+        <header class="topbar">
+            <h2>Home Feed</h2>
+            <input type="text" placeholder="Search SocialHub...">
+            <div class="user">👤</div>
+        </header>
+
+
+        <!-- STORIES -->
+        <section class="stories">
+            <div class="story">
+                <div class="story-img">👤</div>
+                <p>Your Story</p>
+            </div>
+
+            <div class="story">
+                <div class="story-img">😊</div>
+                <p>Rahul</p>
+            </div>
+
+            <div class="story">
+                <div class="story-img">😎</div>
+                <p>Priya</p>
+            </div>
+
+            <div class="story">
+                <div class="story-img">👩</div>
+                <p>Anjali</p>
+            </div>
+
+            <div class="story">
+                <div class="story-img">🧑</div>
+                <p>Aman</p>
+            </div>
+        </section>
+
+
+        <!-- CREATE POST -->
+        <section class="create-post">
+            <div class="profile-icon">👤</div>
+            <input type="text" placeholder="What's on your mind?">
+            <button>Post</button>
+        </section>
+
+
+        <!-- POST 1 -->
+        <article class="post">
+            <div class="post-header">
+                <div class="profile-icon">👨</div>
+                <div>
+                    <h4>Rahul Sharma</h4>
+                    <small>@rahul_design · 2 hours ago</small>
+                </div>
+                <span class="platform">📸 Instagram</span>
+            </div>
+
+            <p>Enjoying the beautiful nature today! 🌿
+                Life is better when you explore.
+            </p>
+
+            <img class="post-image"
+            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900"
+            alt="Beautiful nature">
+
+            <div class="post-stats">
+                ❤️ 2.4K Likes &nbsp; 💬 120 Comments
+            </div>
+
+            <div class="post-actions">
+                <button>❤️ Like</button>
+                <button>💬 Comment</button>
+                <button>↗ Share</button>
+            </div>
+        </article>
+
+
+        <!-- POST 2 -->
+        <article class="post">
+            <div class="post-header">
+                <div class="profile-icon">👩</div>
+                <div>
+                    <h4>Priya Patel</h4>
+                    <small>@priya_official · 4 hours ago</small>
+                </div>
+                <span class="platform">📘 Facebook</span>
+            </div>
+
+            <p>Success comes from hard work and consistency.
+                Keep learning and keep growing! 🚀
+            </p>
+
+            <div class="post-stats">
+                👍 850 Likes &nbsp; 💬 75 Comments
+            </div>
+
+            <div class="post-actions">
+                <button>👍 Like</button>
+                <button>💬 Comment</button>
+                <button>↗ Share</button>
+            </div>
+        </article>
+
+
+        <!-- POST 3 -->
+        <article class="post">
+            <div class="post-header">
+                <div class="profile-icon">🧑</div>
+                <div>
+                    <h4>Aman Verma</h4>
+                    <small>@aman_tech · 5 hours ago</small>
+                </div>
+                <span class="platform">𝕏 X</span>
+            </div>
+
+            <p>Just completed my new web development project!
+                HTML + CSS = Creativity 💻
+            </p>
+
+            <div class="post-stats">
+                ❤️ 560 Likes &nbsp; 💬 48 Comments
+            </div>
+
+            <div class="post-actions">
+                <button>❤️ Like</button>
+                <button>💬 Reply</button>
+                <button>↗ Repost</button>
+            </div>
+        </article>
+
+
+        <!-- POST 4 -->
+        <article class="post">
+            <div class="post-header">
+                <div class="profile-icon">👨‍💼</div>
+                <div>
+                    <h4>Tech Community</h4>
+                    <small>LinkedIn · 6 hours ago</small>
+                </div>
+                <span class="platform">💼 LinkedIn</span>
+            </div>
+
+            <p>Technology is changing the world.
+                Keep improving your skills and building your future!
+            </p>
+
+            <div class="post-stats">
+                👍 1.2K Reactions &nbsp; 💬 90 Comments
+            </div>
+
+            <div class="post-actions">
+                <button>👍 Like</button>
+                <button>💬 Comment</button>
+                <button>↗ Share</button>
+            </div>
+        </article>
+
+    </main>
+
+
+    <!-- RIGHT SIDEBAR -->
+    <aside class="right-sidebar">
+
+        <div class="suggestions">
+            <h3>People You May Know</h3>
+
+            <div class="person">
+                <span>👨</span>
+                <div>
+                    <b>Rohit Kumar</b>
+                    <small>Web Developer</small>
+                </div>
+                <button>Follow</button>
+            </div>
+
+            <div class="person">
+                <span>👩</span>
+                <div>
+                    <b>Neha Singh</b>
+                    <small>Designer</small>
+                </div>
+                <button>Follow</button>
+            </div>
+        </div>
+
+        <div class="trending">
+            <h3>Trending Topics</h3>
+            <p>#WebDevelopment</p>
+            <p>#Technology</p>
+            <p>#Photography</p>
+            <p>#Innovation</p>
+        </div>
+
+        <footer>
+            About · Privacy · Terms
+            <p>© 2026 SocialHub</p>
+        </footer>
+
+    </aside>
+
+</div>
+
+</body>
+</html>
